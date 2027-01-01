@@ -3,6 +3,9 @@ title: "Building MWAVS: A Plugin-Based OWASP Top 10 Scanner in Python"
 date: 2026-12-28 10:00:00 +0530
 categories: [Projects, AppSec]
 tags: [python, owasp, vulnerability-scanner, appsec, mwavs]
+image:
+  path: /assets/img/posts/mwavs-architecture.jpg
+  alt: MWAVS modular web vulnerability scanner architecture
 ---
 
 When learning web application security, it is easy to end up with a folder full of one-off scripts for XSS, SQLi, or directory brute-forcing. I built **[MWAVS](https://github.com/r0zx/mwavs)** (Modular Web Application Vulnerability Scanner) to organize those checks into a single, extensible Python framework.

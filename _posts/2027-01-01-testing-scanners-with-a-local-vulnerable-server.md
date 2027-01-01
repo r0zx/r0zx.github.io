@@ -3,6 +3,9 @@ title: "Testing Web Security Scanners Locally Without Touching Production"
 date: 2027-01-01 11:00:00 +0530
 categories: [AppSec, Testing]
 tags: [testing, pytest, python, security-tooling, mwavs]
+image:
+  path: /assets/img/posts/local-testbed.jpg
+  alt: Testing web security scanners against a local vulnerable server
 ---
 
 Scanning third-party websites without explicit permission is illegal and unreliable for regression testing. To test **[MWAVS](https://github.com/r0zx/mwavs)** safely and deterministically, I bundled a lightweight local vulnerable server (`demo_environment/vulnerable_demo_server.py`) and wired it directly into `pytest`.
