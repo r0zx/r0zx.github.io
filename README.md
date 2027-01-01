@@ -6,6 +6,7 @@ Source for [r0zx.github.io](https://r0zx.github.io), a portfolio and writing sit
 
 - **Home** — featured projects and recent writing
 - **Projects** — MWAVS and Sec-Utils
+- **CTF Walkthroughs** — selected writeups from training labs
 - **About** — focus areas and contact links
 - **Writing** — project notes and testing writeups
 
