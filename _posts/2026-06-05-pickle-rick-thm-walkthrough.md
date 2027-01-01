@@ -5,6 +5,9 @@ permalink: /posts/pickle-rick-thm-walkthrough/
 categories: [CTF, Web Security]
 tags: [tryhackme, enumeration, command-execution, linux]
 description: "A TryHackMe Pickle Rick walkthrough using web enumeration, exposed credentials, constrained command execution, and a lab shell."
+image:
+  path: /assets/img/posts/ctf-pickle-rick-cover.png
+  alt: Glowing green clue jar beside a terminal in a dim lab
 ---
 
 This walkthrough covers the TryHackMe **Pickle Rick** room. The target is a disposable lab machine; replace `<TARGET_IP>` and `<ATTACKER_IP>` with the addresses assigned to your room and VPN connection.

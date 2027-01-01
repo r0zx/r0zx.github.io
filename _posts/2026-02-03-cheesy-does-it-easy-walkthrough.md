@@ -5,6 +5,9 @@ permalink: /posts/cheesy-does-it-easy-walkthrough/
 categories: [CTF, Web Security]
 tags: [bugforge, business-logic, burp-suite, input-validation]
 description: "A BugForge.io CTF walkthrough of a business-logic flaw caused by accepting a negative tip percentage."
+image:
+  path: /assets/img/posts/ctf-cheesy-cover.png
+  alt: Pizza order receipt and balance scale illustrating a negative-tip logic bug
 ---
 
 This walkthrough covers the **Cheesy Does It (Easy)** challenge. The issue is a server-side validation bug: the order flow accepts a negative tip percentage, allowing the submitted total to be reduced to zero.

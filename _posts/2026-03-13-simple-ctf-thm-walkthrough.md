@@ -5,6 +5,9 @@ permalink: /posts/simple-ctf-thm-walkthrough/
 categories: [CTF, Web Security]
 tags: [tryhackme, cms-made-simple, sqli, privilege-escalation]
 description: "A TryHackMe Simple CTF walkthrough covering service discovery, CMS Made Simple SQL injection, SSH access, and a sudo Vim misconfiguration."
+image:
+  path: /assets/img/posts/ctf-simple-cover.png
+  alt: Web portal, command terminal, and server linked by an escalation path
 ---
 
 This is my walkthrough for the TryHackMe **Simple CTF** room. The target address is assigned by the lab and changes between sessions; replace `<TARGET_IP>` with the address shown in your own room.
