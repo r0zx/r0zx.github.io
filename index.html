@@ -6,120 +6,64 @@ title: Home
 <style>
   .portfolio-home { --ph-accent: #85e1c0; --ph-line: rgba(127, 148, 165, .22); max-width: 980px; margin: 0 auto; }
   .portfolio-home a { text-decoration: none; }
-  .ph-hero { position: relative; overflow: hidden; padding: clamp(2rem, 6vw, 4.8rem); margin: 1rem 0 2.2rem; border: 1px solid var(--ph-line); border-radius: 24px; background: radial-gradient(ellipse at 88% 8%, rgba(76, 191, 154, .17), transparent 38%), linear-gradient(135deg, rgba(27, 43, 52, .96), rgba(18, 26, 34, .98)); }
+  .ph-hero { position: relative; overflow: hidden; padding: clamp(2rem, 5vw, 3.7rem); margin: .7rem 0 1.8rem; border: 1px solid var(--ph-line); border-radius: 22px; background: radial-gradient(ellipse at 88% 8%, rgba(76, 191, 154, .19), transparent 38%), linear-gradient(135deg, rgba(27, 43, 52, .96), rgba(18, 26, 34, .98)); }
   [data-mode="light"] .ph-hero { background: radial-gradient(ellipse at 88% 8%, rgba(76, 191, 154, .16), transparent 38%), linear-gradient(135deg, #f1faf6, #f8fafc); }
-  .ph-kicker { display: inline-flex; align-items: center; gap: .55rem; color: var(--ph-accent); font: 700 .76rem/1.2 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .11em; text-transform: uppercase; }
-  .ph-kicker::before { width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; content: ""; box-shadow: 0 0 14px currentColor; }
-  .ph-hero h1 { max-width: 700px; margin: 1rem 0 .9rem; color: var(--heading-color, inherit); font-size: clamp(2.25rem, 6vw, 4.2rem); line-height: 1.04; letter-spacing: -.045em; }
+  .ph-kicker { display: inline-flex; align-items: center; gap: .55rem; color: var(--ph-accent); font: 700 .75rem/1.2 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .11em; text-transform: uppercase; }
+  .ph-kicker::before { width: .48rem; height: .48rem; border-radius: 50%; background: currentColor; content: ""; box-shadow: 0 0 14px currentColor; }
+  .ph-hero h1 { max-width: 740px; margin: 1rem 0 .8rem; color: var(--heading-color, inherit); font-size: clamp(2.1rem, 5.3vw, 3.7rem); line-height: 1.04; letter-spacing: -.045em; }
   .ph-hero h1 span { color: var(--ph-accent); }
-  .ph-lede { max-width: 660px; margin: 0; color: var(--text-muted-color, #aab7c1); font-size: clamp(1rem, 2vw, 1.16rem); line-height: 1.75; }
-  .ph-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.7rem; }
-  .ph-button { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .78rem 1.05rem; border: 1px solid var(--ph-line); border-radius: 999px; color: inherit; font-size: .9rem; font-weight: 700; transition: transform .18s ease, border-color .18s ease; }
+  .ph-lede { max-width: 660px; margin: 0; color: var(--text-muted-color, #aab7c1); font-size: clamp(.98rem, 1.8vw, 1.1rem); line-height: 1.72; }
+  .ph-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.35rem; }
+  .ph-button { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .68rem .95rem; border: 1px solid var(--ph-line); border-radius: 999px; color: inherit; font-size: .86rem; font-weight: 700; transition: transform .18s ease, border-color .18s ease; }
   .ph-button:hover { transform: translateY(-2px); border-color: var(--ph-accent); }
   .ph-button-primary { border-color: var(--ph-accent); background: var(--ph-accent); color: #10221d; }
-  .ph-section { margin: 2.8rem 0; }
-  .ph-section-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
-  .ph-section h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.025em; }
-  .ph-section-head p { margin: .35rem 0 0; color: var(--text-muted-color, #aab7c1); font-size: .93rem; }
-  .ph-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .ph-card { display: flex; flex-direction: column; min-height: 210px; padding: 1.35rem; border: 1px solid var(--ph-line); border-radius: 16px; background: var(--card-bg, rgba(30, 39, 48, .55)); transition: transform .18s ease, border-color .18s ease; }
-  .ph-card:hover { transform: translateY(-3px); border-color: rgba(133, 225, 192, .65); }
-  .ph-card-top { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
-  .ph-card h3 { margin: 1rem 0 .5rem; font-size: 1.12rem; }
-  .ph-card p { margin: 0; color: var(--text-muted-color, #aab7c1); font-size: .93rem; line-height: 1.65; }
-  .ph-card-link { margin-top: auto; padding-top: 1.1rem; color: var(--ph-accent); font-size: .88rem; font-weight: 700; }
-  .ph-mark { color: var(--ph-accent); font: 700 .76rem ui-monospace, SFMono-Regular, Consolas, monospace; }
-  .ph-tags { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .9rem; }
-  .ph-tags span { padding: .28rem .55rem; border: 1px solid var(--ph-line); border-radius: 999px; color: var(--text-muted-color, #aab7c1); font: .73rem ui-monospace, SFMono-Regular, Consolas, monospace; }
-  .ph-note { padding: 1.25rem 1.4rem; border-left: 3px solid var(--ph-accent); border-radius: 0 12px 12px 0; background: rgba(133, 225, 192, .07); color: var(--text-muted-color, #aab7c1); line-height: 1.7; }
-  .ph-note strong { color: var(--text-color, inherit); }
-  @media (max-width: 640px) { .ph-grid { grid-template-columns: 1fr; } .ph-section-head { align-items: start; flex-direction: column; } .ph-hero { border-radius: 18px; } }
-  @media (prefers-reduced-motion: reduce) { .ph-button, .ph-card { transition: none; } }
+  .ph-label { color: var(--ph-accent); font: 700 .72rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
+  .ph-project { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, .86fr); overflow: hidden; margin: 1.4rem 0 2rem; border: 1px solid var(--ph-line); border-radius: 18px; background: var(--card-bg, rgba(30, 39, 48, .55)); }
+  .ph-project-copy { display: flex; flex-direction: column; align-items: start; padding: clamp(1.3rem, 3vw, 2rem); }
+  .ph-project h2 { margin: .55rem 0 .6rem; font-size: clamp(1.3rem, 2.3vw, 1.7rem); letter-spacing: -.03em; }
+  .ph-project p { margin: 0; color: var(--text-muted-color, #aab7c1); font-size: .94rem; line-height: 1.7; }
+  .ph-project-art { min-height: 220px; background: #101c25; }
+  .ph-project-art img { display: block; width: 100%; height: 100%; min-height: 220px; object-fit: cover; }
+  .ph-tags { display: flex; flex-wrap: wrap; gap: .42rem; margin-top: 1rem; }
+  .ph-tags span { padding: .27rem .54rem; border: 1px solid var(--ph-line); border-radius: 999px; color: var(--text-muted-color, #aab7c1); font: .71rem ui-monospace, SFMono-Regular, Consolas, monospace; }
+  .ph-link { margin-top: auto; padding-top: 1.15rem; color: var(--ph-accent); font-size: .88rem; font-weight: 700; }
+  .ph-other { margin: -.7rem 0 2rem; color: var(--text-muted-color, #aab7c1); font-size: .9rem; }
+  .ph-other a { color: var(--ph-accent); font-weight: 700; }
+  .ph-feed-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin: 2.4rem 0 .5rem; }
+  .ph-feed-head h2 { margin: 0; font-size: 1.42rem; letter-spacing: -.025em; }
+  .ph-feed-head p { margin: .25rem 0 0; color: var(--text-muted-color, #aab7c1); font-size: .9rem; }
+  .ph-feed-head a { color: var(--ph-accent); font-size: .85rem; font-weight: 700; white-space: nowrap; }
+  @media (max-width: 680px) { .ph-project { grid-template-columns: 1fr; } .ph-project-art { order: -1; min-height: 190px; } .ph-project-art img { min-height: 190px; max-height: 250px; } .ph-feed-head { align-items: start; flex-direction: column; } }
+  @media (prefers-reduced-motion: reduce) { .ph-button { transition: none; } }
 </style>
 
 <div class="portfolio-home">
   <section class="ph-hero" aria-labelledby="portfolio-title">
-    <div class="ph-kicker">Application security · Python tooling</div>
-    <h1 id="portfolio-title">I build tools to make <span>web security</span> easier to test.</h1>
-    <p class="ph-lede">I’m Yatin Dhiman, also known as r0zx. I work on practical AppSec learning, vulnerability research, and small tools that turn repeatable security checks into clearer workflows.</p>
+    <div class="ph-kicker">r0zx / security notes</div>
+    <h1 id="portfolio-title">Application security, <span>built and tested.</span></h1>
+    <p class="ph-lede">I’m Yatin Dhiman. I build Python security tools and document what I learn from web testing and CTF labs, with an emphasis on repeatable checks and useful findings.</p>
     <div class="ph-actions">
-      <a class="ph-button ph-button-primary" href="/projects/">Explore my work <span aria-hidden="true">↗</span></a>
-      <a class="ph-button" href="/about/">More about me</a>
+      <a class="ph-button ph-button-primary" href="/projects/">Explore projects <span aria-hidden="true">↗</span></a>
       <a class="ph-button" href="/ctf/">CTF walkthroughs</a>
-      <a class="ph-button" href="mailto:dhimanyatin4@gmail.com">Get in touch</a>
+      <a class="ph-button" href="mailto:dhimanyatin4@gmail.com">Contact</a>
     </div>
   </section>
 
-  <section class="ph-section" aria-labelledby="featured-work">
-    <div class="ph-section-head">
-      <div><h2 id="featured-work">Selected work</h2><p>Security tooling built to be useful, modular, and testable.</p></div>
-      <a class="ph-card-link" href="/projects/">All projects ↗</a>
+  <div class="ph-label">Featured project</div>
+  <a class="ph-project" href="https://github.com/r0zx/mwavs">
+    <div class="ph-project-copy">
+      <span class="ph-label">Python · AppSec · Open source</span>
+      <h2>MWAVS</h2>
+      <p>A plugin-based web vulnerability scanner with modular checks, context-aware XSS detection, and reports in HTML, JSON, and text.</p>
+      <div class="ph-tags"><span>OWASP</span><span>Security testing</span><span>Python</span></div>
+      <span class="ph-link">Explore the project ↗</span>
     </div>
-    <div class="ph-grid">
-      <a class="ph-card" href="https://github.com/r0zx/mwavs">
-        <div class="ph-card-top"><span class="ph-mark">01 / FEATURED</span><span aria-hidden="true">↗</span></div>
-        <h3>MWAVS</h3>
-        <p>A plugin-based Python web vulnerability scanner with modular checks, context-aware XSS detection, and reports in HTML, JSON, and text.</p>
-        <div class="ph-tags"><span>Python</span><span>AppSec</span><span>OWASP</span></div>
-        <span class="ph-card-link">View project on GitHub ↗</span>
-      </a>
-      <a class="ph-card" href="https://github.com/r0zx/Sec-Utils">
-        <div class="ph-card-top"><span class="ph-mark">02 / TOOLKIT</span><span aria-hidden="true">↗</span></div>
-        <h3>Sec-Utils</h3>
-        <p>A collection of Python security utilities and experiments, gathered in one place.</p>
-        <div class="ph-tags"><span>Python</span><span>Utilities</span></div>
-        <span class="ph-card-link">View repository ↗</span>
-      </a>
-    </div>
-  </section>
+    <div class="ph-project-art"><img src="/assets/img/posts/mwavs-architecture.jpg" alt="MWAVS scanner architecture diagram" loading="lazy"></div>
+  </a>
+  <p class="ph-other">Also building: <a href="https://github.com/r0zx/Sec-Utils">Sec-Utils</a>, a collection of Python security utilities.</p>
 
-  <section class="ph-section" aria-labelledby="ctf-writing">
-    <div class="ph-section-head">
-      <div><h2 id="ctf-writing">CTF walkthroughs</h2><p>Lab notes on enumeration, web flaws, and privilege escalation.</p></div>
-      <a class="ph-card-link" href="/ctf/">All walkthroughs ↗</a>
-    </div>
-    <div class="ph-grid">
-      <a class="ph-card" href="/posts/pickle-rick-thm-walkthrough/">
-        <div class="ph-card-top"><span class="ph-mark">TRYHACKME</span><span aria-hidden="true">↗</span></div>
-        <h3>Pickle Rick</h3>
-        <p>Web enumeration, exposed challenge credentials, and constrained command execution.</p>
-        <span class="ph-card-link">Read walkthrough ↗</span>
-      </a>
-      <a class="ph-card" href="/posts/simple-ctf-thm-walkthrough/">
-        <div class="ph-card-top"><span class="ph-mark">TRYHACKME</span><span aria-hidden="true">↗</span></div>
-        <h3>Simple CTF</h3>
-        <p>CMS Made Simple SQL injection, SSH access, and a sudo Vim escalation path.</p>
-        <span class="ph-card-link">Read walkthrough ↗</span>
-      </a>
-      <a class="ph-card" href="/posts/cheesy-does-it-easy-walkthrough/">
-        <div class="ph-card-top"><span class="ph-mark">BUGFORGE.IO</span><span aria-hidden="true">↗</span></div>
-        <h3>Cheesy Does It</h3>
-        <p>How accepting a negative tip value can reduce an order total to zero.</p>
-        <span class="ph-card-link">Read walkthrough ↗</span>
-      </a>
-    </div>
+  <section class="ph-feed-head" aria-labelledby="recent-writing">
+    <div><h2 id="recent-writing">Recent writeups</h2><p>CTF walkthroughs, project notes, and practical testing lessons.</p></div>
+    <a href="/archives/">Browse the archive ↗</a>
   </section>
-
-  <section class="ph-section" aria-labelledby="recent-writing">
-    <div class="ph-section-head">
-      <div><h2 id="recent-writing">Notes from the work</h2><p>Design decisions, test lessons, and practical security engineering.</p></div>
-      <a class="ph-card-link" href="/archives/">Browse all writing ↗</a>
-    </div>
-    <div class="ph-grid">
-      <a class="ph-card" href="/posts/building-mwavs-a-plugin-based-owasp-top-10-scanner-in-python/">
-        <div class="ph-card-top"><span class="ph-mark">PROJECT NOTES</span><span aria-hidden="true">↗</span></div>
-        <h3>Building MWAVS</h3>
-        <p>Why I separated the scanner’s transport, plugin, and reporting layers—and what I learned about reducing noisy findings.</p>
-        <span class="ph-card-link">Read the writeup ↗</span>
-      </a>
-      <a class="ph-card" href="/posts/testing-web-security-scanners-locally-without-touching-production/">
-        <div class="ph-card-top"><span class="ph-mark">TESTING NOTES</span><span aria-hidden="true">↗</span></div>
-        <h3>Testing scanners locally</h3>
-        <p>A deterministic local testbed for scanner behavior, including soft-404 handling and redirect edge cases.</p>
-        <span class="ph-card-link">Read the writeup ↗</span>
-      </a>
-    </div>
-  </section>
-
-  <aside class="ph-note"><strong>My focus:</strong> learning how real web applications fail, then building and testing tools that make those failure modes easier to understand. I use isolated local labs for testing and keep experiments reproducible.</aside>
 </div>
