@@ -1,5 +1,7 @@
 ---
 layout: archives
 icon: fas fa-archive
-order: 3
+title: Writing
+permalink: /archives/
+order: 2
 ---

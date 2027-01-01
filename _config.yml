@@ -14,12 +14,12 @@ timezone: Asia/Kolkata
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: r0zx # the main title
+title: Yatin Dhiman | r0zx # the main title
 
-tagline: AppSec, Vulnerability Research & Security Tooling # it will display as the subtitle
+tagline: Application Security · Vulnerability Research · Python Tooling # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Cybersecurity notes, AppSec tooling, and lab writeups by Yatin Dhiman (r0zx).
+  Yatin Dhiman (r0zx) builds practical Python tools for application security and writes about web vulnerability research and repeatable security testing.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.

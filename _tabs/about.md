@@ -1,25 +1,27 @@
 ---
-# the default layout is 'page'
-icon: fas fa-info-circle
-order: 4
+title: About
+icon: fas fa-user-astronaut
+order: 3
 ---
 
-Hi, I'm **Yatin Dhiman** (`r0zx`), a cybersecurity enthusiast focused on **Application Security (AppSec)**, **OWASP Top 10** testing, and building Python security tooling.
+I’m **Yatin Dhiman**, known online as **r0zx**. I’m interested in application security, web vulnerability research, and practical Python tooling.
 
-## Focus Areas
+My work is hands-on: understand a security behavior, build a small way to test it, and document what the test reveals. I’m especially interested in making scanner results more useful by reducing false positives and creating repeatable local test environments.
 
-- Web application security auditing and vulnerability analysis
-- Building modular security scanners and automation scripts in Python
-- Hands-on offensive and defensive practice on TryHackMe
+## What I work on
+
+- **Application security:** web testing, vulnerability analysis, and OWASP-related checks.
+- **Security tooling:** modular Python utilities and scanner features.
+- **Reproducible testing:** local vulnerable applications and test cases for scanner behavior.
 
 ## Projects
 
-- **[MWAVS](https://github.com/r0zx/mwavs)** — A plugin-based OWASP Top 10 web vulnerability scanner in Python featuring context-aware XSS checks, multi-DBMS SQLi error detection, adaptive soft-404 directory fuzzing, a Rich terminal console, and HTML/JSON/TXT reporting.
+- **[MWAVS](https://github.com/r0zx/mwavs)** — A plugin-based web vulnerability scanner in Python, with modular checks and HTML, JSON, and text reports. [Read the build notes](/posts/building-mwavs-plugin-web-scanner/).
 - **[Sec-Utils](https://github.com/r0zx/Sec-Utils)** — A collection of Python security utilities.
 
-## Profiles & Contact
+## Find me
 
-- **TryHackMe:** [tryhackme.com/p/r0zx](https://tryhackme.com/p/r0zx)
-- **GitHub:** [github.com/r0zx](https://github.com/r0zx)
-- **X / Twitter:** [@mrXr0zx](https://x.com/mrXr0zx)
-- **Email:** [dhimanyatin4@gmail.com](mailto:dhimanyatin4@gmail.com)
+- [GitHub](https://github.com/r0zx)
+- [TryHackMe](https://tryhackme.com/p/r0zx)
+- [X / Twitter](https://x.com/mrXr0zx)
+- [Email](mailto:dhimanyatin4@gmail.com)
