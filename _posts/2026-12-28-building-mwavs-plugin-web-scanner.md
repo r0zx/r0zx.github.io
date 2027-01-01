@@ -1,6 +1,7 @@
 ---
 title: "Building MWAVS: A Plugin-Based OWASP Top 10 Scanner in Python"
 date: 2026-12-28 10:00:00 +0530
+permalink: /posts/building-mwavs-a-plugin-based-owasp-top-10-scanner-in-python/
 categories: [Projects, AppSec]
 tags: [python, owasp, vulnerability-scanner, appsec, mwavs]
 image:

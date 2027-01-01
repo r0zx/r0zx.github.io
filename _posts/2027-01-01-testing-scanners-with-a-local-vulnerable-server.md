@@ -1,6 +1,7 @@
 ---
 title: "Testing Web Security Scanners Locally Without Touching Production"
 date: 2027-01-01 11:00:00 +0530
+permalink: /posts/testing-web-security-scanners-locally-without-touching-production/
 categories: [AppSec, Testing]
 tags: [testing, pytest, python, security-tooling, mwavs]
 image:

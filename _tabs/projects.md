@@ -13,8 +13,8 @@ Tools and experiments focused on practical web application security.
 The project emphasizes actionable output: context-aware XSS checks, adaptive directory discovery, and reports in HTML, JSON, or plain text. A local vulnerable demo server supports repeatable testing without sending probes to production sites.
 
 - [Source code on GitHub](https://github.com/r0zx/mwavs)
-- [How the plugin architecture came together](/posts/building-mwavs-plugin-web-scanner/)
-- [How I test scanner behavior locally](/posts/testing-scanners-with-a-local-vulnerable-app/)
+- [How the plugin architecture came together](/posts/building-mwavs-a-plugin-based-owasp-top-10-scanner-in-python/)
+- [How I test scanner behavior locally](/posts/testing-web-security-scanners-locally-without-touching-production/)
 
 ## Sec-Utils
 

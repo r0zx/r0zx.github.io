@@ -16,7 +16,7 @@ My work is hands-on: understand a security behavior, build a small way to test i
 
 ## Projects
 
-- **[MWAVS](https://github.com/r0zx/mwavs)** — A plugin-based web vulnerability scanner in Python, with modular checks and HTML, JSON, and text reports. [Read the build notes](/posts/building-mwavs-plugin-web-scanner/).
+- **[MWAVS](https://github.com/r0zx/mwavs)** — A plugin-based web vulnerability scanner in Python, with modular checks and HTML, JSON, and text reports. [Read the build notes](/posts/building-mwavs-a-plugin-based-owasp-top-10-scanner-in-python/).
 - **[Sec-Utils](https://github.com/r0zx/Sec-Utils)** — A collection of Python security utilities.
 
 ## Find me

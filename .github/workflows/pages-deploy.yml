@@ -63,7 +63,7 @@ jobs:
             echo "Jekyll front matter was published as page content."
             exit 1
           fi
-          for page in projects about archives; do
+          for page in projects about archives categories tags; do
             if [ ! -f "$SITE_DIR/$page/index.html" ]; then
               echo "Missing generated page: $page"
               exit 1
