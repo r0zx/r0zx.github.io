@@ -20,3 +20,7 @@ bundle exec jekyll serve
 ```
 
 The site is deployed to GitHub Pages through the workflow in `.github/workflows/`.
+
+## Publishing a writeup
+
+Keep unfinished work in `_drafts/`. Before publishing, follow the [post publishing checklist](docs/post-publishing-checklist.md), then move the finished post into `_posts/` and add CTF writeups to the CTF index.
